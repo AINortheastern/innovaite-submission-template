@@ -1,15 +1,15 @@
 <!-- Please replace anything appearing between curly brackets with your submission's value.  -->
 
-# { Project Name }
+# { TBD }
 
-{ A quick one line explanation of your project. }
+{ A real-time global crisis simulation platform that uses an AI Swarm of specialists to analyze and visualize cascading risks on an interactive 3D map. }
 
 ## Details
 
-- { What problem does this project solve? }
-- { Did you use any interesting libraries or services? }
-- { What extension type(s) did you build? }
-- { If given longer, what would be the next improvement you would make? }
+- { Addresses the difficulty of predicting second-and-third-order effects of global catastrophes }
+- { OpenAI (GPT-5.2) for analysis, MiniMax (M2.5) for agents in swarm }
+- { Next.js Web Application with a custom AI agent orchestration backend and a WebGL-powered geospatial frontend }
+- { If given longer, what would be the next improvement you would make? TBD get as much as possible done first}
 
 ## Set Up Instructions
 
